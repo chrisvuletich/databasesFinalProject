@@ -8,4 +8,3 @@ CREATE TABLE users (
 
     FOREIGN KEY (student_id) REFERENCES student(ID),
     FOREIGN KEY (instructor_id) REFERENCES instructor(ID)
-);
